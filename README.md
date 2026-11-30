@@ -74,8 +74,8 @@ Sub-Web-Modify 是基于 [CareyWang/sub-web](https://github.com/CareyWang/sub-we
 | 项目地址 | https://github.com/aaronaevum/sub-web-modify | `.env` 的 `VUE_APP_PROJECT` |
 | 前端地址 | https://sb.aaronlx.cc.cd:8445 | 甲骨文机器 Docker 部署（`sub-web` 容器 + Caddy 反代），与后端同机 |
 | 默认后端地址 | https://sb.aaronlx.cc.cd:8444 | `.env` 的 `VUE_APP_SUBCONVERTER_DEFAULT_BACKEND`，也是 `src/views/Subconverter.vue` 中表单的默认后端 |
-| 短链接后端 | https://v1.mk | `.env` 的 `VUE_APP_MYURLS_DEFAULT_BACKEND` |
-| 文本托管后端 | https://subapi.v1.mk | `.env` 的 `VUE_APP_CONFIG_UPLOAD_BACKEND` |
+| 短链接后端 | https://sb.aaronlx.cc.cd:8446 | `.env` 的 `VUE_APP_MYURLS_DEFAULT_BACKEND`，甲骨文上自建的 MyUrls（SQLite 存储） |
+| 文本托管后端 | https://sb.aaronlx.cc.cd:8447 | `.env` 的 `VUE_APP_CONFIG_UPLOAD_BACKEND`，甲骨文上自建的文本托管服务 |
 | 默认远程配置 | `ACL4SSR_Online.ini`（CM 的 ACL4SSR 规则） | `src/views/Subconverter.vue` 的 `form.remoteConfig` |
 | 站点图标 | `1Aaron.png`（我自己的头像图标，存放在 loon 仓库） | `public/index.html` 的 icon 链接 |
 
@@ -91,10 +91,10 @@ VUE_APP_PROJECT = "https://github.com/aaronaevum/sub-web-modify"
 VUE_APP_SUBCONVERTER_DEFAULT_BACKEND = "https://sb.aaronlx.cc.cd:8444"
 
 # 短链接后端
-VUE_APP_MYURLS_DEFAULT_BACKEND = "https://v1.mk"
+VUE_APP_MYURLS_DEFAULT_BACKEND = "https://sb.aaronlx.cc.cd:8446"
 
 # 文本托管后端
-VUE_APP_CONFIG_UPLOAD_BACKEND = "https://subapi.v1.mk"
+VUE_APP_CONFIG_UPLOAD_BACKEND = "https://sb.aaronlx.cc.cd:8447"
 ```
 
 ### 2. src/views/Subconverter.vue
