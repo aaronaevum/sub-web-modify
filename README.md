@@ -72,6 +72,7 @@ Sub-Web-Modify 是基于 [CareyWang/sub-web](https://github.com/CareyWang/sub-we
 | 配置项 | 当前值 | 所在文件 |
 |---|---|---|
 | 项目地址 | https://github.com/aaronaevum/sub-web-modify | `.env` 的 `VUE_APP_PROJECT` |
+| 前端地址 | https://sb.aaronlx.cc.cd:8445 | 甲骨文机器 Docker 部署（`sub-web` 容器 + Caddy 反代），与后端同机 |
 | 默认后端地址 | https://sb.aaronlx.cc.cd:8444 | `.env` 的 `VUE_APP_SUBCONVERTER_DEFAULT_BACKEND`，也是 `src/views/Subconverter.vue` 中表单的默认后端 |
 | 短链接后端 | https://v1.mk | `.env` 的 `VUE_APP_MYURLS_DEFAULT_BACKEND` |
 | 文本托管后端 | https://subapi.v1.mk | `.env` 的 `VUE_APP_CONFIG_UPLOAD_BACKEND` |
