@@ -72,7 +72,7 @@ Sub-Web-Modify 是基于 [CareyWang/sub-web](https://github.com/CareyWang/sub-we
 | 配置项 | 当前值 | 所在文件 |
 |---|---|---|
 | 项目地址 | https://github.com/aaronaevum/sub-web-modify | `.env` 的 `VUE_APP_PROJECT` |
-| 默认后端地址 | https://sb.715114.xyz:8443 | `.env` 的 `VUE_APP_SUBCONVERTER_DEFAULT_BACKEND`，也是 `src/views/Subconverter.vue` 中表单的默认后端 |
+| 默认后端地址 | https://sb.aaronlx.cc.cd:8444 | `.env` 的 `VUE_APP_SUBCONVERTER_DEFAULT_BACKEND`，也是 `src/views/Subconverter.vue` 中表单的默认后端 |
 | 短链接后端 | https://v1.mk | `.env` 的 `VUE_APP_MYURLS_DEFAULT_BACKEND` |
 | 文本托管后端 | https://subapi.v1.mk | `.env` 的 `VUE_APP_CONFIG_UPLOAD_BACKEND` |
 | 默认远程配置 | `ACL4SSR_Online.ini`（CM 的 ACL4SSR 规则） | `src/views/Subconverter.vue` 的 `form.remoteConfig` |
@@ -87,7 +87,7 @@ Sub-Web-Modify 是基于 [CareyWang/sub-web](https://github.com/CareyWang/sub-we
 VUE_APP_PROJECT = "https://github.com/aaronaevum/sub-web-modify"
 
 # API 后端
-VUE_APP_SUBCONVERTER_DEFAULT_BACKEND = "https://sb.715114.xyz:8443"
+VUE_APP_SUBCONVERTER_DEFAULT_BACKEND = "https://sb.aaronlx.cc.cd:8444"
 
 # 短链接后端
 VUE_APP_MYURLS_DEFAULT_BACKEND = "https://v1.mk"
@@ -98,7 +98,7 @@ VUE_APP_CONFIG_UPLOAD_BACKEND = "https://subapi.v1.mk"
 
 ### 2. src/views/Subconverter.vue
 
-表单默认后端与 `.env` 保持一致，同为 `https://sb.715114.xyz:8443`；改后端时两个文件要同步改。默认远程配置为 CM 的 ACL4SSR `ACL4SSR_Online.ini`。
+表单默认后端与 `.env` 保持一致，同为 `https://sb.aaronlx.cc.cd:8444`；改后端时两个文件要同步改。默认远程配置为 CM 的 ACL4SSR `ACL4SSR_Online.ini`。
 
 ## 📋 支持的客户端
 
