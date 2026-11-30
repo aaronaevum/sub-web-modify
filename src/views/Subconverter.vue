@@ -343,6 +343,7 @@ export default {
           "自动判断客户端": "auto",
         },
         shortTypes: {
+          "自建短链（sb.aaronlx.cc.cd）": "https://sb.aaronlx.cc.cd:8446/short",
           "v1.mk": "https://v1.mk/short",
           "d1.mk": "https://d1.mk/short",
           "dlj.tf": "https://dlj.tf/short",
@@ -791,7 +792,7 @@ export default {
         sourceSubUrl: "",
         clientType: "",
         customBackend: this.getUrlParam() == "" ? "https://sb.aaronlx.cc.cd:8444" : this.getUrlParam(),
-        shortType: "https://v1.mk/short",
+        shortType: "https://sb.aaronlx.cc.cd:8446/short",
         remoteConfig: "https://raw.githubusercontent.com/cmliu/ACL4SSR/main/Clash/config/ACL4SSR_Online.ini",
         excludeRemarks: "",
         includeRemarks: "",
