@@ -343,7 +343,7 @@ export default {
           "自动判断客户端": "auto",
         },
         shortTypes: {
-          "自建短链（sb.aaronlx.cc.cd）": "https://sb.aaronlx.cc.cd:8446/short",
+          "sb.aaronlx.cc.cd": "https://sb.aaronlx.cc.cd:8446/short",
           "v1.mk": "https://v1.mk/short",
           "d1.mk": "https://d1.mk/short",
           "dlj.tf": "https://dlj.tf/short",
